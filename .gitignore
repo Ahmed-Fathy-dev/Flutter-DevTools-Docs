@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/settings.json
+node_modules/
+plans/00-overview.md
+plans/01-phase-1-overview-setup.md
+plans/02-phase-2-inspector.md
+plans/03-phase-3-performance.md
+plans/04-phase-4-debugging.md
+plans/05-phase-5-analysis.md
+plans/06-phase-6-appendix.md
+CONTRIBUTING.md
+CHANGELOG.md
+.editorconfig
