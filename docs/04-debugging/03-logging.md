@@ -59,7 +59,7 @@ print('Something happened');
 ```dart
 import 'dart:developer';
 
-// simple log (level: INFO = 800 by default)
+// simple log (level: 0 by default)
 log('User logged in');
 
 // log with extra info

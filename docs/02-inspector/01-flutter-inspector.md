@@ -321,9 +321,9 @@ which uses an additional 2542KB.
 ```dart
 // Instead of loading the full-size image, specify the required size
 Image.asset(
-  'assets/dash.png',
-  cacheWidth: 213,
-  cacheHeight: 392,
+  'dash.png',
+  cacheHeight: 213,
+  cacheWidth: 392,
 )
 ```
 

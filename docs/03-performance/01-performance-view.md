@@ -69,7 +69,7 @@ Your Dart Code
 - **أحمر** — frame بطيئة (jank)
 - **أحمر داكن** — shader compilation jank
 
-> 💡 **Shader Compilation Jank:** أول ما Flutter يرسم widget معين لأول مرة، الـ GPU بيحتاج يـ compile الـ shader بتاعه. ده بييجي في أول تشغيل الـ app أو أول ظهور لـ animation معينة. الحل: استخدم [shader warm-up](https://docs.flutter.dev/perf/rendering-performance) أو اعمل impeller rendering.
+> 💡 **Shader Compilation Jank:** أول ما Flutter يستخدم shader معين لأول مرة، الـ GPU بيحتاج يـ compile الـ shader ده. ده بييجي في أول تشغيل الـ app أو أول ظهور لـ animation معينة. الحل: استخدم [shader warm-up](https://docs.flutter.dev/perf/rendering-performance) أو اعمل impeller rendering.
 
 ![Shader Compilation Jank](https://docs.flutter.dev/assets/images/docs/tools/devtools/shader-compilation-frames-chart.png)
 

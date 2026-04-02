@@ -65,6 +65,9 @@ flutter run --profile --start-paused
 
 # Dart CLI app — fills the buffer then stops (not a ring buffer)
 dart run --profile-startup your_app.dart
+
+# Flutter app — same but with profile mode
+flutter run --profile --profile-startup
 ```
 
 </div>
